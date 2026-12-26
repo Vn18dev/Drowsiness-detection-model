@@ -1,0 +1,17 @@
+drowsiness:
+  train_dir: "datasets/drowsiness/train"
+  val_dir: "datasets/drowsiness/val"
+  test_dir: "datasets/drowsiness/test"
+  classes:
+    0: "awake"
+    1: "sleeping"
+  input_size: [128, 128]
+  output_weights: "models/drowsiness_detection/weights/drowsiness_model.pth"
+
+age:
+  train_dir: "datasets/age/train"
+  val_dir: "datasets/age/val"
+  test_dir: "datasets/age/test"
+  labels_csv: "labels.csv"  # Optional CSV with columns: filename,age (or encode age as <age>_*.jpg)
+  input_size: [128, 128]
+  output_weights: "models/age_detection/weights/age_model.pth"

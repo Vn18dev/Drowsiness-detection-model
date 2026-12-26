@@ -1,0 +1,36 @@
+app:
+  title: "Vehicle Drowsiness Detection System"
+  version: "1.0.0"
+
+models:
+  person_detection:
+    weights_path: "models/person_detection/weights/yolov8n.pt"
+    confidence_threshold: 0.40
+    iou_threshold: 0.45
+    device: "auto"  # "auto", "cpu", or "cuda"
+    use_fallback_if_missing: true
+
+  drowsiness_detection:
+    weights_path: "models/drowsiness_detection/weights/drowsiness_model.pth"
+    input_size: [128, 128]
+    sleep_threshold: 0.50
+    device: "auto"
+
+  age_detection:
+    weights_path: "models/age_detection/weights/age_model.pth"
+    input_size: [128, 128]
+    min_age: 1
+    max_age: 95
+    device: "auto"
+
+detection:
+  process_every_n_frames: 2
+  alert_cooldown_seconds: 5.0
+  save_annotated_outputs: true
+
+paths:
+  output_images: "outputs/images"
+  output_videos: "outputs/videos"
+  output_reports: "outputs/reports"
+  sample_image: "assets/sample_media/sample.jpg"
+  sample_video: "assets/sample_media/sample.mp4"

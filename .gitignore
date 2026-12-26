@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Model weights (keep .gitkeep)
+models/**/weights/*.pt
+models/**/weights/*.pth
+models/**/weights/*.onnx
+
+# Outputs
+outputs/images/*
+outputs/videos/*
+outputs/reports/*
+!outputs/**/.gitkeep
+
+# Datasets
+datasets/drowsiness/**/*.jpg
+datasets/drowsiness/**/*.png
+datasets/age/**/*.jpg
+datasets/age/**/*.png
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
