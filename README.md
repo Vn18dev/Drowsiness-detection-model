@@ -1,6 +1,6 @@
 
 
-# 😴 Driver Drowsiness Detection System
+# Driver Drowsiness Detection System 😴
 
 An AI-powered Driver Drowsiness Detection System designed to monitor a person's eye state and identify signs of drowsiness using deep learning and computer vision. The system analyzes facial and eye features to distinguish between **awake** and **sleeping** states, helping identify potential driver fatigue and reduce the risk of accidents caused by drowsiness.
 
