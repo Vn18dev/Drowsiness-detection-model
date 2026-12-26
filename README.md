@@ -457,7 +457,7 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 
 **Interface:** Streamlit GUI
 
-**Repository:** [Drowsiness Detection System]([https://github.com/YOUR_USERNAME/Drowsiness-Detection-System](https://github.com/Vn18dev/Drowsiness-detection-model))
+**Repository:** [Drowsiness Detection Model](https://github.com/Vn18dev/Drowsiness-detection-model))
 
 ---
 
