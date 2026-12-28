@@ -12,6 +12,9 @@ venv/
 models/**/weights/*.pt
 models/**/weights/*.pth
 models/**/weights/*.onnx
+!models/age_detection/weights/age_model.pth
+!models/drowsiness_detection/weights/drowsiness_model.pth
+!models/person_detection/weights/yolov8n.pt
 
 # Outputs
 outputs/images/*

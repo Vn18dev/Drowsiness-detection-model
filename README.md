@@ -308,10 +308,23 @@ models/trained/best_model.keras
 ### Step 6: Run the Application
 
 ```bash
-streamlit run gui/app.py
+streamlit run streamlit_app.py
 ```
 
 The application will launch in your default browser.
+
+### Deploy on Streamlit Community Cloud
+
+1. Push this project to a GitHub repository.
+2. Create an app in [Streamlit Community Cloud](https://share.streamlit.io/).
+3. Select the repository and branch, and set the main file path to
+   `streamlit_app.py`.
+4. Choose Python 3.11.
+
+Python dependencies are installed from `requirements.txt`; Linux runtime
+libraries for OpenCV are installed from `packages.txt`. The trained person,
+drowsiness, and age model weights are required and are allowed by `.gitignore`;
+add them to Git so Cloud can load the same models as your local app.
 
 ---
 
